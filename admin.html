@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Prakruthi Aqua Admin</title>
+    <meta
+      name="description"
+      content="Internal dashboard for Prakruthi Aqua admins to review and approve dealer access requests."
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="admin-page">
+    <header class="topbar">
+      <div class="container topbar-inner">
+        <p>Internal use only — manage dealer approvals securely</p>
+        <div class="topbar-actions">
+          <a href="mailto:hello@prakruthiaqua.in">Support inbox</a>
+          <span>•</span>
+          <a href="index.html">Back to site</a>
+        </div>
+      </div>
+    </header>
+
+    <nav class="navbar">
+      <div class="container nav-inner">
+        <div class="brand">
+          <img src="assets/logo.jpg" alt="Prakruthi Aqua logo" class="brand-logo" />
+          <div class="brand-text">
+            <span class="brand-name">Prakruthi Aqua</span>
+            <span class="brand-tagline">Admin dashboard</span>
+          </div>
+        </div>
+        <button class="nav-toggle" id="navToggle" aria-label="Open menu">
+          <span></span><span></span><span></span>
+        </button>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="dealer.html">Dealer</a></li>
+          <li><a class="active" href="admin.html">Admin</a></li>
+        </ul>
+        <a class="btn btn-nav" href="#products-admin">Manage Products</a>
+      </div>
+    </nav>
+
+    <main>
+      <section class="section admin-hero">
+        <div class="container split">
+          <div>
+            <p class="pill">Private dashboard</p>
+            <h1>Dealer approvals</h1>
+            <p>
+              Review the latest access requests submitted from the public landing page. Approving a request
+              immediately unlocks the dealer portal for that browser session.
+            </p>
+            <div class="admin-hero-actions">
+              <button class="btn" id="clearRequests">Clear processed requests</button>
+              <a class="btn btn-secondary" href="index.html">View live site</a>
+            </div>
+            <small>Data stored locally for demo purposes. Hook this up to your backend in production.</small>
+          </div>
+          <div class="admin-metrics">
+            <div class="admin-metric-card">
+              <span>Pending</span>
+              <strong id="requestCounterPending">0</strong>
+            </div>
+            <div class="admin-metric-card">
+              <span>Approved</span>
+              <strong id="requestCounterApproved">0</strong>
+            </div>
+            <div class="admin-metric-card">
+              <span>Rejected</span>
+              <strong id="requestCounterRejected">0</strong>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="requests">
+        <div class="container">
+          <div class="admin-panel-header">
+            <h2>Latest dealer requests</h2>
+            <p id="adminStatus"></p>
+          </div>
+          <div id="requestEmpty" class="admin-empty">
+            <p>No pending requests yet.</p>
+            <small>Once prospects submit the form, they will appear here.</small>
+          </div>
+          <div class="admin-requests" id="requestList"></div>
+        </div>
+      </section>
+
+      <section class="section" id="products-admin">
+        <div class="container">
+          <div id="productsAdminContainer"></div>
+        </div>
+      </section>
+
+      <section class="section" id="notifications">
+        <div class="container">
+          <div class="admin-panel-header">
+            <h2>Notifications <span class="notification-badge" id="notificationCount" style="display: none;">0</span></h2>
+          </div>
+          <div id="notificationsContainer"></div>
+        </div>
+      </section>
+
+      <section class="section" id="orders">
+        <div class="container">
+          <div id="ordersContainer"></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-inner">
+        <p>© <span id="year"></span> Prakruthi Aqua Products • Admin console</p>
+        <p class="footer-links">
+          <a href="index.html">Public site</a>
+          <span>•</span>
+          <a href="dealer.html">Dealer portal</a>
+        </p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
+

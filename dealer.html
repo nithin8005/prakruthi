@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Prakruthi Aqua Dealer Portal</title>
+    <meta
+      name="description"
+      content="Official dealer website for Prakruthi Aqua Products – medicine, fish food & bird food categories with fast delivery and 100% authentic products."
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="dealer-page">
+    <header class="topbar">
+      <div class="container topbar-inner">
+        <p>Partner with Prakruthi Aqua Products • Fast delivery across India</p>
+        <div class="topbar-actions">
+          <a href="tel:9036993371">Call 9036993371</a>
+          <span>•</span>
+          <a href="https://wa.me/919036993371" target="_blank" rel="noopener noreferrer">WhatsApp us</a>
+        </div>
+      </div>
+    </header>
+
+    <nav class="navbar">
+      <div class="container nav-inner">
+        <div class="brand">
+          <img src="assets/logo.jpg" alt="Prakruthi Aqua logo" class="brand-logo" />
+          <div class="brand-text">
+            <span class="brand-name">Prakruthi Aqua</span>
+            <span class="brand-tagline">Official Dealer Network</span>
+          </div>
+        </div>
+        <button class="nav-toggle" id="navToggle" aria-label="Open menu">
+          <span></span><span></span><span></span>
+        </button>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="#products">Products</a></li>
+          <li><a href="#cart">Cart</a></li>
+          <li><a href="#my-orders">My Orders</a></li>
+          <li><a href="#notifications">Notifications <span class="notification-badge" id="navNotificationCount" style="display: none;">0</span></a></li>
+          <li><a href="#why"></a></li>
+          <li><a href="#categories">Product Categories</a></li>
+          <li><a href="#benefits">Dealer Benefits</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li><a class="active" href="dealer.html">Dealer</a></li>
+          <li><a href="admin.html"></a></li>
+        </ul>
+        <a class="btn btn-nav" href="https://prakruthiaqua.in/" target="_blank" rel="noopener noreferrer"
+          >Main Store</a
+        >
+      </div>
+    </nav>
+
+    <main>
+      <section class="dealer-hero" id="home">
+        <div class="container hero-inner">
+          <div class="hero-content">
+            <p class="pill">Now expanding our dealer network across India</p>
+            <h1>
+              Become an
+              <span class="accent">authorised dealer</span> for premium aquarium & pet products.
+            </h1>
+            <p class="hero-subtitle">
+              Join hands with Prakruthi Aqua Products – a trusted name for aquarium medicines, fish foods,
+              plant lusher nutrients and bird foods with fast delivery and 100% authentic products.
+            </p>
+            <div class="hero-actions">
+              <a href="#contact" class="btn">Apply as Dealer</a>
+              <a href="https://prakruthiaqua.in/" target="_blank" rel="noopener noreferrer" class="btn btn-outline"
+                >View Main Website</a
+              >
+            </div>
+            <div class="hero-badges">
+              <div class="badge">
+                <span class="badge-number">100%</span>
+                <span class="badge-label">Authentic Products</span>
+              </div>
+              <div class="badge">
+                <span class="badge-number">7 Days</span>
+                <span class="badge-label">Return Policy</span>
+              </div>
+              <div class="badge">
+                <span class="badge-number">Fast</span>
+                <span class="badge-label">Pan‑India Delivery</span>
+              </div>
+            </div>
+          </div>
+          <div class="hero-card">
+            <div class="hero-card-header">
+              <h2>Dealer Enquiry Snapshot</h2>
+              <p>Typical products our dealers love to stock:</p>
+            </div>
+            <ul class="product-pills">
+              <li>Fish Medicine – Algae Assassin, Methylene Blue, Breath Easy</li>
+              <li>Plant Medicine – Macro & Micro Nutrients, Liquid CO₂</li>
+              <li>Fish Food – Shrimp‑E, Blood Worms, Micro Bites, Pellets</li>
+              <li>Bird Food – Foxtail Seeds, Mix Seeds, Sunflower Seeds</li>
+            </ul>
+            <div class="hero-card-footer">
+              <p>Get dealer pricing, marketing support & priority dispatch.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="dealer-section" id="why">
+        <div class="container">
+          <h2 class="section-title">Why partner with Prakruthi Aqua?</h2>
+          <p class="section-subtitle">
+            Inspired by our main marketplace
+            <a href="https://prakruthiaqua.in/" target="_blank" rel="noopener noreferrer">prakruthiaqua.in</a>,
+            this dealer portal focuses on wholesale, consistency and support.
+          </p>
+          <div class="grid three">
+            <div class="dealer-card">
+              <h3>Wide product range</h3>
+              <p>
+                Stock medicines, fish foods, plant nutrients and bird foods under one trusted brand, making it
+                easier to serve your local customers.
+              </p>
+            </div>
+            <div class="dealer-card">
+              <h3>Attractive dealer margins</h3>
+              <p>Exclusive dealer pricing, bulk discounts and promotional offers to grow profitably.</p>
+            </div>
+            <div class="dealer-card">
+              <h3>Reliable logistics</h3>
+              <p>
+                Enjoy fast pan‑India delivery, safe packaging and a clear return policy so you can sell
+                confidently.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="dealer-section dealer-section-alt" id="categories">
+        <div class="container">
+          <h2 class="section-title">Key product categories</h2>
+          <p class="section-subtitle">
+            The same categories you see on our main site, structured for dealer orders and bulk quantities.
+          </p>
+          <div class="grid three">
+            <div class="dealer-card category-card">
+              <span class="tag tag-green">Medicine</span>
+              <h3>Fish & Plant Medicines</h3>
+              <p>Algae Assassin, Anti Bacto Clear, Breath Easy, Liquid CO₂, Water Conditioner and more.</p>
+            </div>
+            <div class="dealer-card category-card">
+              <span class="tag tag-blue">Fish Food</span>
+              <h3>Premium Fish Foods</h3>
+              <p>Shrimp‑E, Blood Worms, Tubifex Worms, Micro Bites, Micro Pellets and speciality feeds.</p>
+            </div>
+            <div class="dealer-card category-card">
+              <span class="tag tag-gold">Birds Food</span>
+              <h3>Bird Seeds & Mixes</h3>
+              <p>Foxtail Seeds, Mix Seeds, Sunflower Seeds and other high‑quality bird foods.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="dealer-section" id="benefits">
+        <div class="container">
+          <h2 class="section-title">Dealer benefits at a glance</h2>
+          <div class="grid two benefits-grid">
+            <ul class="list">
+              <li>Authorised dealer certificate & branding support</li>
+              <li>Priority access to new launches and top SKUs</li>
+              <li>Dedicated WhatsApp support for orders</li>
+              <li>Pan‑India shipping with safe packaging</li>
+            </ul>
+            <ul class="list">
+              <li>7‑day return policy on eligible products</li>
+              <li>Flexible MOQs for growing retailers</li>
+              <li>Seasonal schemes & display materials</li>
+              <li>Digital listing support on our main platform</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="dealer-section" id="products">
+        <div class="container">
+          <h2 class="section-title">Products Catalog</h2>
+          <p class="section-subtitle">
+            Browse our product range. Minimum order quantity is 50 units per product.
+          </p>
+          <div class="products-grid" id="productsContainer"></div>
+        </div>
+      </section>
+
+      <section class="dealer-section dealer-section-alt" id="cart">
+        <div class="container">
+          <h2 class="section-title">Shopping Cart</h2>
+          <div class="cart-container" id="cartContainer">
+            <div class="cart-items" id="cartItems">
+              <p>Your cart is empty</p>
+            </div>
+            <div class="cart-summary">
+              <p class="cart-total">Total: <span id="cartTotal">₹0.00</span></p>
+            </div>
+          </div>
+          <div class="order-form-container">
+            <h3>Place Order</h3>
+            <form class="form" id="orderForm" onsubmit="return false;">
+              <div class="form-field">
+                <label for="dealerName">Your Name</label>
+                <input type="text" id="dealerName" name="dealerName" placeholder="Enter your name" required />
+              </div>
+              <div class="form-field">
+                <label for="dealerPhone">Phone Number</label>
+                <input type="tel" id="dealerPhone" name="dealerPhone" placeholder="9036XXXXXX" required />
+              </div>
+              <div class="form-field">
+                <label for="dealerAddress">Delivery Address</label>
+                <textarea id="dealerAddress" name="dealerAddress" rows="3" placeholder="Enter complete delivery address" required></textarea>
+              </div>
+              <button type="submit" class="btn">Place Order</button>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <section class="dealer-section" id="notifications">
+        <div class="container">
+          <h2 class="section-title">Notifications <span class="notification-badge" id="dealerNotificationCount" style="display: none;">0</span></h2>
+          <div id="dealerNotificationsContainer"></div>
+        </div>
+      </section>
+
+      <section class="dealer-section dealer-section-alt" id="my-orders">
+        <div class="container">
+          <div id="dealerOrdersContainer"></div>
+        </div>
+      </section>
+
+      <section class="dealer-section dealer-section-alt" id="contact">
+        <div class="container contact-grid">
+          <div>
+            <h2 class="section-title">Apply to become a dealer</h2>
+            <p class="section-subtitle">
+              Share your details and our team will contact you with pricing, catalogue and terms.
+            </p>
+
+            <form class="form" id="dealerForm" onsubmit="return false;" autocomplete="on">
+              <div class="form-row">
+                <div class="form-field">
+                  <label for="name">Full name</label>
+                  <input type="text" id="name" name="name" placeholder="Enter your name" required />
+                </div>
+                <div class="form-field">
+                  <label for="business">Shop / Business name</label>
+                  <input
+                    type="text"
+                    id="business"
+                    name="business"
+                    placeholder="Enter store or business name"
+                    required
+                  />
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-field">
+                  <label for="phone">Mobile number</label>
+                  <input type="tel" id="phone" name="phone" placeholder="9036XXXXXX" required />
+                </div>
+                <div class="form-field">
+                  <label for="email">Email (optional)</label>
+                  <input type="email" id="email" name="email" placeholder="you@example.com" />
+                </div>
+              </div>
+
+              <div class="form-field">
+                <label for="location">City & State</label>
+                <input
+                  type="text"
+                  id="location"
+                  name="location"
+                  placeholder="e.g. Yelahanka, Bengaluru, Karnataka"
+                  required
+                />
+              </div>
+
+              <div class="form-field">
+                <label for="categoriesInterest">Interested categories</label>
+                <select id="categoriesInterest" name="categoriesInterest">
+                  <option value="All">All categories</option>
+                  <option value="Medicine">Medicine</option>
+                  <option value="Fish Food">Fish Food</option>
+                  <option value="Birds Food">Birds Food</option>
+                </select>
+              </div>
+
+              <div class="form-field">
+                <label for="message">Tell us about your store</label>
+                <textarea
+                  id="message"
+                  name="message"
+                  rows="4"
+                  placeholder="Customers you serve, brands you carry, monthly volume, etc."
+                ></textarea>
+              </div>
+
+              <div class="form-actions">
+                <button type="submit" class="btn" id="submitBtn">Send enquiry via WhatsApp</button>
+                <p class="form-note">
+                  This opens WhatsApp with your details pre‑filled to our official number
+                  <strong>9036993371</strong>.
+                </p>
+              </div>
+            </form>
+          </div>
+
+          <aside class="contact-info">
+            <div class="dealer-card">
+              <h3>Head office</h3>
+              <p>
+                2nd Cross, Veera Sagar Main Road,<br />
+                Near Amba Bhavani Temple, Attur Layout,<br />
+                Chikkadinne, Yelahanka New Town,<br />
+                Bengaluru
+              </p>
+            </div>
+            <div class="dealer-card">
+              <h3>Quick contacts</h3>
+              <p>
+                Phone: <a href="tel:9036993371">9036993371</a><br />
+                WhatsApp:
+                <a href="https://wa.me/919036993371" target="_blank" rel="noopener noreferrer">Chat with us</a>
+              </p>
+              <p>
+                Main site:
+                <a href="https://prakruthiaqua.in/" target="_blank" rel="noopener noreferrer">prakruthiaqua.in</a>
+              </p>
+            </div>
+          </aside>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-inner">
+        <p>
+          © <span id="year"></span> Prakruthi Aqua Products — Dealer Portal.
+        </p>
+        <p class="footer-links">
+          <a href="https://prakruthiaqua.in/" target="_blank" rel="noopener noreferrer">Main Website</a>
+          <span>•</span>
+          <a href="#contact">Become a Dealer</a>
+        </p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
+
